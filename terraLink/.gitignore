@@ -1,0 +1,5 @@
+*.o
+.pio/
+.vscode/
+test/host/build/
+_to_delete/
