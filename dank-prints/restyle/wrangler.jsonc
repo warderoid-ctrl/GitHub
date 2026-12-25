@@ -1,0 +1,7 @@
+{
+  // Lets Cloudflare publish the ./site folder whenever the GitHub repo changes.
+  // "name" must match the project name in the Cloudflare dashboard.
+  "name": "dankprints",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site", "not_found_handling": "404-page" }
+}

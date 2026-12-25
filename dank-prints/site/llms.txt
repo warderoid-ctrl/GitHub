@@ -4,17 +4,17 @@
 
 ## Key facts
 - Business: Dank Prints, Bournemouth, Dorset, United Kingdom
-- Email: hello@dankprints.co.uk
-- Ordering: request a free quote at https://dankprints.co.uk/quote/ ; reply usually within one working day with a fixed price and a Stripe payment link
+- Email: hello@dankprints.xyz
+- Ordering: request a free quote at https://dankprints.xyz/quote/ ; reply usually within one working day with a fixed price and a Stripe payment link
 - Payment: card, Apple Pay, Google Pay via Stripe
 - Fulfilment: free local collection in Bournemouth and Poole by arrangement, or tracked UK delivery
 - Areas served: Bournemouth, Poole, Christchurch, Wimborne, Ferndown, Sandbanks, Westbourne, Boscombe, Southbourne, Parkstone, Broadstone, Dorset, UK-wide by post
 
 ## Services
-- [Resin 3D printing](https://dankprints.co.uk/resin-3d-printing/): Crisp, high-resolution prints for anything small and detailed: tabletop armies, figures, busts, jewellery masters and display pieces.
-- [FDM 3D printing](https://dankprints.co.uk/fdm-3d-printing/): Tough plastic prints for things that get used: prototypes, replacement parts, brackets, enclosures, organisers and multi-colour pieces.
-- [Custom LED neon sign making](https://dankprints.co.uk/neon-signs/): Custom LED neon for shops, bars, weddings, gaming setups and bedrooms. Any wording, any colour, cut to shape on clear acrylic.
-- [3D design and modelling](https://dankprints.co.uk/3d-design-modelling/): We turn ideas, sketches, photos and broken parts into 3D files, then print them. Also: fixing broken STL files that won't print.
+- [Resin 3D printing](https://dankprints.xyz/resin-3d-printing/): Crisp, high-resolution prints for anything small and detailed: tabletop armies, figures, busts, jewellery masters and display pieces.
+- [FDM 3D printing](https://dankprints.xyz/fdm-3d-printing/): Tough plastic prints for things that get used: prototypes, replacement parts, brackets, enclosures, organisers and multi-colour pieces.
+- [Custom LED neon sign making](https://dankprints.xyz/neon-signs/): Custom LED neon for shops, bars, weddings, gaming setups and bedrooms. Any wording, any colour, cut to shape on clear acrylic.
+- [3D design and modelling](https://dankprints.xyz/3d-design-modelling/): We turn ideas, sketches, photos and broken parts into 3D files, then print them. Also: fixing broken STL files that won't print.
 
 ## Typical turnaround
 - Resin and FDM printing: 2 to 7 working days after payment
@@ -22,5 +22,5 @@
 - LED neon signs: 2 to 3 weeks
 
 ## More
-- [FAQ](https://dankprints.co.uk/faq/)
-- [Get a quote](https://dankprints.co.uk/quote/)
+- [FAQ](https://dankprints.xyz/faq/)
+- [Get a quote](https://dankprints.xyz/quote/)

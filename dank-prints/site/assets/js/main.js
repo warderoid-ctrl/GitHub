@@ -176,7 +176,7 @@
         .catch(function () {
           status.hidden = false;
           status.className = "form-status is-error";
-          status.textContent = "That didn't send. Check your connection and try again, or email hello@dankprints.co.uk with the same details.";
+          status.textContent = "That didn't send. Check your connection and try again, or email hello@dankprints.xyz with the same details.";
         })
         .finally(function () {
           btn.disabled = false;

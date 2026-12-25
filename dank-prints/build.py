@@ -16,9 +16,9 @@ ROOT = Path(__file__).parent / "site"
 # ---------------------------------------------------------------------------
 # Business facts. PLACEHOLDERS are flagged in AUDIT.md — confirm before launch.
 # ---------------------------------------------------------------------------
-SITE = "https://dankprints.co.uk"          # PLACEHOLDER domain
+SITE = "https://dankprints.xyz"
 NAME = "Dank Prints"
-EMAIL = "hello@dankprints.co.uk"           # PLACEHOLDER
+EMAIL = "hello@dankprints.xyz"
 INSTAGRAM = "https://www.instagram.com/dankprints"  # PLACEHOLDER (not in schema until confirmed)
 TOWN = "Bournemouth"
 AREAS = ["Bournemouth", "Poole", "Christchurch", "Wimborne", "Ferndown", "Sandbanks",

@@ -38,8 +38,8 @@ Plus `sitemap.xml`, `robots.txt` (AI crawlers allowed), `llms.txt`, `_headers` (
 
 | # | Item | Where | Current value |
 |---|---|---|---|
-| 1 | **Domain** | `build.py` → `SITE` | `https://dankprints.co.uk` (also on the OG image) |
-| 2 | **Email** | `build.py` → `EMAIL` and the `main.js` error message | `hello@dankprints.co.uk` |
+| 1 | **Domain** | `build.py` → `SITE` | `https://dankprints.xyz` (also on the OG image) |
+| 2 | **Email** | `build.py` → `EMAIL` and the `main.js` error message | `hello@dankprints.xyz` |
 | 3 | **Instagram / socials** | `build.py` → `INSTAGRAM` (footer only, deliberately kept out of schema) | `instagram.com/dankprints` |
 | 4 | **Form endpoint** | `data-endpoint` on `#quote-form` in `build.py` | empty, so the form runs in **demo mode** and says so on submit |
 | 5 | **Saturn 4 Ultra: 12K or 16K?** | Resin spec sheet + copy | Written as 12K, ~218 × 122 × 220 mm. The 16K version is slightly smaller. |

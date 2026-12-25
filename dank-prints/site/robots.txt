@@ -21,4 +21,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://dankprints.co.uk/sitemap.xml
+Sitemap: https://dankprints.xyz/sitemap.xml
